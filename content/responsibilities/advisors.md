@@ -18,7 +18,7 @@ Advisory services are optional within the FedRAMP shared responsibility model. F
     review, endorse, or take any responsibility for advisory services or their use.
 
     Advisory services who indicate that a listing in the FedRAMP Marketplace is any special
-    badge or certification from FedRAMP is sending an strong red flag.
+    badge or certification from FedRAMP is sending a strong red flag.
 
 ---
 
